@@ -6,7 +6,7 @@ def main():
 
     rag = RAGChain()
 
-    question = "What activities are planned for December?"
+    question = "What is the registration deadline for the intergalactic space research competition?"
 
     print(f"\nQuestion: {question}")
     print("\nGenerating answer...\n")
